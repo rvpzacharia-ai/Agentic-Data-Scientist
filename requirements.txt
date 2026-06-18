@@ -1,0 +1,12 @@
+streamlit>=1.33.0
+pandas==2.2.1
+numpy==1.26.4
+scikit-learn==1.4.1.post1
+groq>=1.1.2
+python-dotenv==1.0.1
+plotly==5.20.0
+openpyxl==3.1.2
+crewai>=0.80.0
+crewai-tools>=0.76.0
+apscheduler
+litellm[proxy]
